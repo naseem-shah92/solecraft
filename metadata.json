@@ -1,0 +1,6 @@
+{
+  "name": "SoleCraft",
+  "description": "An ultra-luxury editorial-style e-commerce platform for handcrafted premium footwear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
