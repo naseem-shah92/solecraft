@@ -1,20 +1,23 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+  <h1>SoleCraft</h1>
+  <p><b>Handcrafted Premium Footwear — Editorial E-Commerce</b></p>
 </div>
 
-# Run and deploy your AI Studio app
+## Overview
 
-This contains everything you need to run your app locally.
+An ultra-luxury, editorial-style e-commerce platform for handcrafted premium footwear, with shop, product details, wishlist, cart, and checkout.
 
-View your app in AI Studio: https://ai.studio/apps/d93f69fb-5793-4247-bb19-81b23d556d6f
+## Tech Stack
 
-## Run Locally
+React 19, TypeScript, Vite 6, Tailwind CSS 4, Framer Motion, Express
 
-**Prerequisites:**  Node.js
+## Getting Started
 
+1. `npm install`
+2. Set `GEMINI_API_KEY` in `.env.local`
+3. `npm run dev`
+4. `npm run build`
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Author
+
+**Muhammad Aaban Shah**

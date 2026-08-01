@@ -1,7 +1,10 @@
 {
-  "name": "react-example",
-  "private": true,
+  "name": "solecraft",
   "version": "0.0.0",
+  "description": "An ultra-luxury editorial-style e-commerce platform for handcrafted premium footwear.",
+  "author": "Muhammad Aaban Shah",
+  "license": "MIT",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
